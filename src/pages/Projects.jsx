@@ -40,11 +40,11 @@ const projects = [
     ],
   },
   {
-    name: "Tea Garden",
+    name: "khanaghor",
     type: "Business Website",
-    image: "/assets/projects/tea.png",
+    image: "/assets/projects/kh.jpeg",
     details: "A platform for tracking daily sales, inventory, and top products.",
-    live: "https://tea-garden.vercel.app/",
+    live: "https://khanaghor.vercel.app/",
     badges: [
       { name: "React", icon: FaReact, color: "text-[#61DAFB]" },
       { name: "Tailwind", icon: SiTailwindcss, color: "text-[#06B6D4]" },
